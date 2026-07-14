@@ -8,3 +8,5 @@ def sub(a, b):
 def mul(a, b):
     return a * b
 
+def double(a):
+    return a * 2
